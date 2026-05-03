@@ -1,0 +1,23 @@
+{
+  "overview": "A multi-tool Progressive Web App for calculating time and date differences. Features three independent calculators: Duration Calculator (time between two times), Days Calculator (days between dates with age calculation), and Day & Duration Calculator (combined date+time difference). Clean red/white branding, installable on all platforms.",
+  "features": [
+    "Duration Calculator with 24-hour and AM/PM support",
+    "Days Calculator with age calculation feature",
+    "Day and Duration Calculator combining date and time",
+    "Smart result formatting — omits zero-value units",
+    "PWA installable on Android, iOS, Windows, Mac, Linux, and web",
+    "Vidya-themed cursive branding with red/white color scheme",
+    "Responsive layout for mobile and desktop"
+  ],
+  "category": "tools",
+  "tags": [
+    "calculator",
+    "time",
+    "date",
+    "duration",
+    "pwa",
+    "productivity",
+    "mobile"
+  ],
+  "last_updated": "2026-04-27T10:05:21.382Z"
+}

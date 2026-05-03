@@ -1,0 +1,41 @@
+{
+  "name": "Day and Time Calculator",
+  "short_name": "Day & Time",
+  "description": "Calculate time durations, date ranges, and combined day+time differences. Works offline on all devices.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#DC143C",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    {
+      "src": "./assets/generated/icon-512x512.dim_512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/generated/icon-512x512.dim_512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Duration Calculator",
+      "short_name": "Duration",
+      "description": "Calculate time duration between two times",
+      "url": "./?tab=duration",
+      "icons": [{"src": "./assets/generated/icon-512x512.dim_512x512.png", "sizes": "96x96"}]
+    },
+    {
+      "name": "Days Calculator",
+      "short_name": "Days",
+      "description": "Calculate days between two dates",
+      "url": "./?tab=days",
+      "icons": [{"src": "./assets/generated/icon-512x512.dim_512x512.png", "sizes": "96x96"}]
+    }
+  ]
+}

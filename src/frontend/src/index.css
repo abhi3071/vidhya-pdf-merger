@@ -1,0 +1,183 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "Fraunces", serif;
+    --font-body: "DM Sans", sans-serif;
+    --font-mono: "Geist Mono", monospace;
+    --radius: 0.5rem;
+
+    --background: 0.99 0 0;
+    --foreground: 0.15 0 0;
+    --card: 1.0 0 0;
+    --card-foreground: 0.15 0 0;
+    --popover: 1.0 0 0;
+    --popover-foreground: 0.15 0 0;
+
+    --primary: 0.53 0.24 27;
+    --primary-foreground: 0.98 0 0;
+
+    --secondary: 0.95 0 0;
+    --secondary-foreground: 0.25 0 0;
+    --muted: 0.92 0 0;
+    --muted-foreground: 0.45 0 0;
+
+    --accent: 0.53 0.24 27;
+    --accent-foreground: 0.98 0 0;
+
+    --destructive: 0.53 0.24 27;
+    --destructive-foreground: 0.98 0 0;
+
+    --border: 0.85 0 0;
+    --input: 0.96 0 0;
+    --ring: 0.53 0.24 27;
+
+    --chart-1: 0.53 0.24 27;
+    --chart-2: 0.65 0.19 265;
+    --chart-3: 0.72 0.15 140;
+    --chart-4: 0.75 0.18 85;
+    --chart-5: 0.68 0.16 30;
+
+    --sidebar: 0.98 0 0;
+    --sidebar-foreground: 0.15 0 0;
+    --sidebar-primary: 0.53 0.24 27;
+    --sidebar-primary-foreground: 0.98 0 0;
+    --sidebar-accent: 0.92 0 0;
+    --sidebar-accent-foreground: 0.25 0 0;
+    --sidebar-border: 0.85 0 0;
+    --sidebar-ring: 0.53 0.24 27;
+  }
+
+  .dark {
+    --background: 0.14 0 0;
+    --foreground: 0.96 0 0;
+    --card: 0.21 0 0;
+    --card-foreground: 0.96 0 0;
+    --popover: 0.26 0 0;
+    --popover-foreground: 0.96 0 0;
+
+    --primary: 0.62 0.22 27;
+    --primary-foreground: 0.98 0 0;
+
+    --secondary: 0.26 0 0;
+    --secondary-foreground: 0.86 0 0;
+    --muted: 0.26 0 0;
+    --muted-foreground: 0.58 0 0;
+
+    --accent: 0.62 0.22 27;
+    --accent-foreground: 0.98 0 0;
+
+    --destructive: 0.62 0.22 27;
+    --destructive-foreground: 0.98 0 0;
+
+    --border: 0.32 0 0;
+    --input: 0.32 0 0;
+    --ring: 0.62 0.22 27;
+
+    --chart-1: 0.62 0.22 27;
+    --chart-2: 0.55 0.18 265;
+    --chart-3: 0.62 0.14 140;
+    --chart-4: 0.65 0.16 85;
+    --chart-5: 0.58 0.15 30;
+
+    --sidebar: 0.21 0 0;
+    --sidebar-foreground: 0.96 0 0;
+    --sidebar-primary: 0.62 0.22 27;
+    --sidebar-primary-foreground: 0.98 0 0;
+    --sidebar-accent: 0.26 0 0;
+    --sidebar-accent-foreground: 0.86 0 0;
+    --sidebar-border: 0.32 0 0;
+    --sidebar-ring: 0.62 0.22 27;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("./assets/fonts/Fraunces.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("./assets/fonts/Fraunces.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./assets/fonts/DMSans.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./assets/fonts/GeistMono.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .text-highlight {
+    @apply bg-primary/10 text-primary font-medium;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-4 py-2 rounded-md bg-primary text-primary-foreground font-medium hover:opacity-90 active:opacity-100 transition-smooth;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-4 py-2 rounded-md bg-muted text-muted-foreground font-medium hover:bg-muted/80 active:bg-muted/90 transition-smooth;
+  }
+
+  .input-field {
+    @apply w-full px-3 py-2 rounded-sm bg-input text-foreground border border-border placeholder-muted-foreground transition-smooth focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary;
+  }
+
+  .header-accent {
+    @apply text-primary font-display font-bold;
+  }
+
+  .logo-text {
+    @apply font-display text-2xl font-bold text-primary;
+  }
+
+  .tab-button {
+    @apply px-4 py-3 text-sm font-medium transition-smooth border-b-2 border-transparent text-muted-foreground hover:text-foreground;
+  }
+
+  .tab-button-active {
+    @apply border-primary text-primary font-semibold;
+  }
+
+  .card-section {
+    @apply bg-card rounded-lg border border-border p-6 shadow-sm;
+  }
+
+  .field-group {
+    @apply flex flex-col gap-2;
+  }
+
+  .field-label {
+    @apply text-sm font-medium text-foreground;
+  }
+}
